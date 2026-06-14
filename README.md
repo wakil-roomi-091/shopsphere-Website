@@ -98,21 +98,5 @@ ShopSphere is a **complete, production-ready e-commerce platform** built with th
 - MongoDB (local or Atlas)
 - Git
 
-### Backend Setup
-
-```bash
-# Clone the backend repository
-git clone https://github.com/wakil-roomi-091/shopsphere-backend.git
-cd shopsphere-backend
-
-# Install dependencies
-npm install
-
-# Create .env file
-echo "PORT=5000" > .env
-echo "MONGODB_URI=mongodb://localhost:27017/shopsphere" >> .env
-echo "JWT_SECRET=your_jwt_secret_key" >> .env
-echo "JWT_EXPIRE=30d" >> .env
-
 # Start the server
 npm run dev

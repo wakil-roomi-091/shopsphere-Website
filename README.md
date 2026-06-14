@@ -1,21 +1,20 @@
 # 🛍️ ShopSphere - Full Stack E-Commerce Platform
 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens)
 
 ## 📋 Overview
 
-ShopSphere is a **complete, production-ready e-commerce platform** built with the MERN stack (MongoDB, Express.js, React, Node.js). It features a fully functional admin panel, user authentication, shopping cart with database persistence, product reviews, job listings, blog system, press mentions, and much more.
+**ShopSphere** is a complete, production-ready e-commerce platform built with the MERN stack. It features a fully functional admin panel, user authentication, shopping cart with database persistence, product reviews, job listings, blog system, press mentions, and much more.
 
-**🔗 Live Demo:** Coming Soon
+🔗 **Live Demo:** *Coming Soon*
 
-**📦 GitHub Repositories:**
-- [Backend API](https://github.com/wakil-roomi-091/shopsphere-backend)
-- [Frontend Client](https://github.com/wakil-roomi-091/shopsphere-frontend)
+📦 **GitHub:** [shopsphere-Website](https://github.com/wakil-roomi-091/shopsphere-Website)
 
 ---
 
@@ -98,5 +97,9 @@ ShopSphere is a **complete, production-ready e-commerce platform** built with th
 - MongoDB (local or Atlas)
 - Git
 
-# Start the server
-npm run dev
+
+### git clone
+
+https://github.com/wakil-roomi-091/shopsphere-Website.git
+
+
